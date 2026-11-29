@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T00:00:00.935080",
+  "updated_at": "2026-11-29T03:00:00.392363",
   "period": "Son 12 Ay (Kasım 2025 - Ekim 2026)",
   "months": [
     "Kas 25",
@@ -276,7 +276,7 @@
     }
   ],
   "live_ticker_feed": {
-    "updated_at": "2026-11-29T00:00:00.935080",
+    "updated_at": "2026-11-29T03:00:00.392363",
     "source": "OPET Resmi İzmir API, Yahoo Finance Spot & EPİAŞ / İzmirgaz",
     "items": [
       {
