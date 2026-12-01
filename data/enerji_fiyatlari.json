@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T03:00:00.434020",
+  "updated_at": "2026-12-01T06:00:00.883344",
   "period": "Son 12 Ay (Kasım 2025 - Ekim 2026)",
   "months": [
     "Kas 25",
@@ -276,15 +276,15 @@
     }
   ],
   "live_ticker_feed": {
-    "updated_at": "2026-12-01T03:00:00.434020",
+    "updated_at": "2026-12-01T06:00:00.883344",
     "source": "OPET Resmi İzmir API, Yahoo Finance Spot & EPİAŞ / İzmirgaz",
     "items": [
       {
         "id": "brent",
         "name": "BRENT PETROL",
         "icon": "🛢️",
-        "val": "$88.00",
-        "chg": "+0.05%",
+        "val": "$88.57",
+        "chg": "+0.69%",
         "trend": "up"
       },
       {
@@ -292,48 +292,48 @@
         "name": "DOĞALGAZ (HH)",
         "icon": "🔥",
         "val": "$3.41",
-        "chg": "+0.71%",
+        "chg": "+0.80%",
         "trend": "up"
       },
       {
         "id": "copper",
         "name": "BAKIR (COMEX)",
         "icon": "🥉",
-        "val": "$5.56/lb",
-        "chg": "+0.34%",
+        "val": "$5.58/lb",
+        "chg": "+0.58%",
         "trend": "up"
       },
       {
         "id": "gold_gram",
         "name": "GRAM ALTIN",
         "icon": "🥇",
-        "val": "5.967 ₺",
-        "chg": "-0.23%",
+        "val": "5.958 ₺",
+        "chg": "-0.51%",
         "trend": "down"
       },
       {
         "id": "silver",
         "name": "GÜMÜŞ (ONS)",
         "icon": "🥈",
-        "val": "$43.20",
-        "chg": "-0.51%",
-        "trend": "down"
+        "val": "$43.52",
+        "chg": "+0.24%",
+        "trend": "up"
       },
       {
         "id": "usd_try",
         "name": "USD/TRY",
         "icon": "💵",
-        "val": "50.83 ₺",
-        "chg": "+0.17%",
+        "val": "50.82 ₺",
+        "chg": "+0.03%",
         "trend": "up"
       },
       {
         "id": "eur_try",
         "name": "EUR/TRY",
         "icon": "💶",
-        "val": "55.36 ₺",
-        "chg": "-0.24%",
-        "trend": "down"
+        "val": "55.38 ₺",
+        "chg": "+0.13%",
+        "trend": "up"
       },
       {
         "id": "motorin",
