@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T09:00:00.548773",
+  "updated_at": "2026-12-01T12:00:00.337600",
   "period": "Son 12 Ay (Kasım 2025 - Ekim 2026)",
   "months": [
     "Kas 25",
@@ -276,63 +276,63 @@
     }
   ],
   "live_ticker_feed": {
-    "updated_at": "2026-12-01T09:00:00.548773",
+    "updated_at": "2026-12-01T12:00:00.337600",
     "source": "OPET Resmi İzmir API, Yahoo Finance Spot & EPİAŞ / İzmirgaz",
     "items": [
       {
         "id": "brent",
         "name": "BRENT PETROL",
         "icon": "🛢️",
-        "val": "$89.24",
-        "chg": "+1.46%",
+        "val": "$89.18",
+        "chg": "+1.39%",
         "trend": "up"
       },
       {
         "id": "natgas",
         "name": "DOĞALGAZ (HH)",
         "icon": "🔥",
-        "val": "$3.43",
-        "chg": "+1.27%",
+        "val": "$3.45",
+        "chg": "+1.92%",
         "trend": "up"
       },
       {
         "id": "copper",
         "name": "BAKIR (COMEX)",
         "icon": "🥉",
-        "val": "$5.60/lb",
-        "chg": "+0.91%",
+        "val": "$5.61/lb",
+        "chg": "+1.19%",
         "trend": "up"
       },
       {
         "id": "gold_gram",
         "name": "GRAM ALTIN",
         "icon": "🥇",
-        "val": "5.973 ₺",
-        "chg": "-0.26%",
-        "trend": "down"
+        "val": "6.008 ₺",
+        "chg": "+0.33%",
+        "trend": "up"
       },
       {
         "id": "silver",
         "name": "GÜMÜŞ (ONS)",
         "icon": "🥈",
-        "val": "$43.82",
-        "chg": "+0.92%",
+        "val": "$44.13",
+        "chg": "+1.64%",
         "trend": "up"
       },
       {
         "id": "usd_try",
         "name": "USD/TRY",
         "icon": "💵",
-        "val": "50.75 ₺",
-        "chg": "-0.12%",
-        "trend": "down"
+        "val": "50.83 ₺",
+        "chg": "+0.04%",
+        "trend": "up"
       },
       {
         "id": "eur_try",
         "name": "EUR/TRY",
         "icon": "💶",
-        "val": "55.35 ₺",
-        "chg": "+0.08%",
+        "val": "55.53 ₺",
+        "chg": "+0.42%",
         "trend": "up"
       },
       {
