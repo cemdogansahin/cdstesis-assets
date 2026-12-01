@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T18:00:00.087928",
+  "updated_at": "2026-12-01T21:00:00.268826",
   "period": "Son 12 Ay (Kasım 2025 - Ekim 2026)",
   "months": [
     "Kas 25",
@@ -276,64 +276,64 @@
     }
   ],
   "live_ticker_feed": {
-    "updated_at": "2026-12-01T18:00:00.087928",
+    "updated_at": "2026-12-01T21:00:00.268826",
     "source": "OPET Resmi İzmir API, Yahoo Finance Spot & EPİAŞ / İzmirgaz",
     "items": [
       {
         "id": "brent",
         "name": "BRENT PETROL",
         "icon": "🛢️",
-        "val": "$91.66",
-        "chg": "+4.21%",
+        "val": "$91.76",
+        "chg": "+4.32%",
         "trend": "up"
       },
       {
         "id": "natgas",
         "name": "DOĞALGAZ (HH)",
         "icon": "🔥",
-        "val": "$3.56",
-        "chg": "+5.14%",
+        "val": "$3.53",
+        "chg": "+4.46%",
         "trend": "up"
       },
       {
         "id": "copper",
         "name": "BAKIR (COMEX)",
         "icon": "🥉",
-        "val": "$5.62/lb",
-        "chg": "+1.36%",
+        "val": "$5.59/lb",
+        "chg": "+0.74%",
         "trend": "up"
       },
       {
         "id": "gold_gram",
         "name": "GRAM ALTIN",
         "icon": "🥇",
-        "val": "5.998 ₺",
-        "chg": "+0.16%",
-        "trend": "up"
+        "val": "5.930 ₺",
+        "chg": "-0.98%",
+        "trend": "down"
       },
       {
         "id": "silver",
         "name": "GÜMÜŞ (ONS)",
         "icon": "🥈",
-        "val": "$43.98",
-        "chg": "+1.29%",
-        "trend": "up"
+        "val": "$43.33",
+        "chg": "-0.22%",
+        "trend": "down"
       },
       {
         "id": "usd_try",
         "name": "USD/TRY",
         "icon": "💵",
         "val": "50.83 ₺",
-        "chg": "+0.05%",
+        "chg": "+0.04%",
         "trend": "up"
       },
       {
         "id": "eur_try",
         "name": "EUR/TRY",
         "icon": "💶",
-        "val": "55.37 ₺",
-        "chg": "+0.12%",
-        "trend": "up"
+        "val": "55.24 ₺",
+        "chg": "-0.12%",
+        "trend": "down"
       },
       {
         "id": "motorin",
