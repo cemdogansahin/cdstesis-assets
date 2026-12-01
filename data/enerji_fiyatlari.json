@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T21:00:00.268826",
+  "updated_at": "2026-12-02T00:00:00.405669",
   "period": "Son 12 Ay (Kasım 2025 - Ekim 2026)",
   "months": [
     "Kas 25",
@@ -182,7 +182,7 @@
     "month_label": "Ekim 2026",
     "electricity_t1": 2.92,
     "electricity_t2": 4.32,
-    "electricity_ptf": 3.07,
+    "electricity_ptf": 3.12,
     "gas_izmir_sm3": 17.88,
     "gas_izmir_kwh": 1.68,
     "gas_spot_sm3": 18.82,
@@ -276,23 +276,23 @@
     }
   ],
   "live_ticker_feed": {
-    "updated_at": "2026-12-01T21:00:00.268826",
+    "updated_at": "2026-12-02T00:00:00.405669",
     "source": "OPET Resmi İzmir API, Yahoo Finance Spot & EPİAŞ / İzmirgaz",
     "items": [
       {
         "id": "brent",
         "name": "BRENT PETROL",
         "icon": "🛢️",
-        "val": "$91.76",
-        "chg": "+4.32%",
+        "val": "$91.97",
+        "chg": "+4.56%",
         "trend": "up"
       },
       {
         "id": "natgas",
         "name": "DOĞALGAZ (HH)",
         "icon": "🔥",
-        "val": "$3.53",
-        "chg": "+4.46%",
+        "val": "$3.51",
+        "chg": "+3.84%",
         "trend": "up"
       },
       {
@@ -300,39 +300,39 @@
         "name": "BAKIR (COMEX)",
         "icon": "🥉",
         "val": "$5.59/lb",
-        "chg": "+0.74%",
+        "chg": "+0.82%",
         "trend": "up"
       },
       {
         "id": "gold_gram",
         "name": "GRAM ALTIN",
         "icon": "🥇",
-        "val": "5.930 ₺",
-        "chg": "-0.98%",
+        "val": "5.955 ₺",
+        "chg": "-0.56%",
         "trend": "down"
       },
       {
         "id": "silver",
         "name": "GÜMÜŞ (ONS)",
         "icon": "🥈",
-        "val": "$43.33",
-        "chg": "-0.22%",
-        "trend": "down"
+        "val": "$43.54",
+        "chg": "+0.27%",
+        "trend": "up"
       },
       {
         "id": "usd_try",
         "name": "USD/TRY",
         "icon": "💵",
         "val": "50.83 ₺",
-        "chg": "+0.04%",
+        "chg": "+0.03%",
         "trend": "up"
       },
       {
         "id": "eur_try",
         "name": "EUR/TRY",
         "icon": "💶",
-        "val": "55.24 ₺",
-        "chg": "-0.12%",
+        "val": "55.22 ₺",
+        "chg": "-0.15%",
         "trend": "down"
       },
       {
@@ -355,7 +355,7 @@
         "id": "epias_ptf",
         "name": "EPİAŞ PTF",
         "icon": "⚡",
-        "val": "3.073 ₺/MWh",
+        "val": "3.118 ₺/MWh",
         "tag": "Spot",
         "trend": "neutral"
       },
