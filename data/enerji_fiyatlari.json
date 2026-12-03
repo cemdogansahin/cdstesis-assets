@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T18:00:00.094888",
+  "updated_at": "2026-12-03T21:00:00.727966",
   "period": "Son 12 Ay (Kasım 2025 - Ekim 2026)",
   "months": [
     "Kas 25",
@@ -276,47 +276,47 @@
     }
   ],
   "live_ticker_feed": {
-    "updated_at": "2026-12-03T18:00:00.094888",
+    "updated_at": "2026-12-03T21:00:00.727966",
     "source": "OPET Resmi İzmir API, Yahoo Finance Spot & EPİAŞ / İzmirgaz",
     "items": [
       {
         "id": "brent",
         "name": "BRENT PETROL",
         "icon": "🛢️",
-        "val": "$90.50",
-        "chg": "-2.33%",
+        "val": "$90.92",
+        "chg": "-1.88%",
         "trend": "down"
       },
       {
         "id": "natgas",
         "name": "DOĞALGAZ (HH)",
         "icon": "🔥",
-        "val": "$3.55",
-        "chg": "+0.00%",
+        "val": "$3.61",
+        "chg": "+1.55%",
         "trend": "up"
       },
       {
         "id": "copper",
         "name": "BAKIR (COMEX)",
         "icon": "🥉",
-        "val": "$5.66/lb",
-        "chg": "-0.23%",
-        "trend": "down"
+        "val": "$5.69/lb",
+        "chg": "+0.35%",
+        "trend": "up"
       },
       {
         "id": "gold_gram",
         "name": "GRAM ALTIN",
         "icon": "🥇",
-        "val": "6.195 ₺",
-        "chg": "+2.96%",
+        "val": "6.169 ₺",
+        "chg": "+2.53%",
         "trend": "up"
       },
       {
         "id": "silver",
         "name": "GÜMÜŞ (ONS)",
         "icon": "🥈",
-        "val": "$46.36",
-        "chg": "+3.66%",
+        "val": "$46.62",
+        "chg": "+4.23%",
         "trend": "up"
       },
       {
@@ -324,15 +324,15 @@
         "name": "USD/TRY",
         "icon": "💵",
         "val": "50.88 ₺",
-        "chg": "+0.04%",
+        "chg": "+0.03%",
         "trend": "up"
       },
       {
         "id": "eur_try",
         "name": "EUR/TRY",
         "icon": "💶",
-        "val": "55.15 ₺",
-        "chg": "+0.04%",
+        "val": "55.14 ₺",
+        "chg": "+0.01%",
         "trend": "up"
       },
       {
