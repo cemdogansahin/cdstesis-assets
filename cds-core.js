@@ -498,7 +498,7 @@
       { id: 'benzin95', name: 'BENZİN 95 (İZMİR)', icon: '🚗', val: '76.39 ₺/Lt', tag: 'OPET', trend: 'neutral' },
       { id: 'epias_ptf', name: 'EPİAŞ PTF', icon: '⚡', val: '3.826 ₺/MWh', tag: 'Spot', trend: 'neutral' },
       { id: 'izmirgaz', name: 'İZMİRGAZ K1', icon: '🏠', val: '1.68 ₺/kWh', tag: 'Konut', trend: 'neutral' },
-      { id: 'izjet', name: 'İZJET JEOTERMAL', icon: '♨️', val: '24.50 ₺/m²', tag: 'Bölgesel', trend: 'neutral' }
+      { id: 'izjet', name: 'İZJET JEOTERMAL', icon: '♨️', val: '1.60 ₺/kWh', tag: '2026-27', trend: 'neutral' }
     ];
 
     function buildGroupHtml(items) {

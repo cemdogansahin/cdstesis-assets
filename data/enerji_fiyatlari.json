@@ -1,8 +1,7 @@
 {
   "updated_at": "2026-12-04T06:00:00.587794",
-  "period": "Son 12 Ay (Kasım 2025 - Ekim 2026)",
+  "period": "Son 12 Ay (Aralık 2025 - Kasım 2026)",
   "months": [
-    "Kas 25",
     "Ara 25",
     "Oca 26",
     "Şub 26",
@@ -13,10 +12,10 @@
     "Tem 26",
     "Ağu 26",
     "Eyl 26",
-    "Eki 26"
+    "Eki 26",
+    "Kas 26"
   ],
   "full_months": [
-    "Kasım 2025",
     "Aralık 2025",
     "Ocak 2026",
     "Şubat 2026",
@@ -27,7 +26,8 @@
     "Temmuz 2026",
     "Ağustos 2026",
     "Eylül 2026",
-    "Ekim 2026"
+    "Ekim 2026",
+    "Kasım 2026"
   ],
   "conversion_factors": {
     "gas_sm3_to_kwh": 10.64,
@@ -36,7 +36,6 @@
   },
   "series_normalized_kwh": {
     "electricity_ptf": [
-      2.784,
       2.973,
       2.895,
       2.078,
@@ -47,14 +46,15 @@
       2.7,
       2.908,
       2.742,
-      2.59
+      2.925,
+      2.851
     ],
     "electricity_res_t1": [
       2.07,
       2.07,
       2.07,
       2.07,
-      2.07,
+      2.92,
       2.92,
       2.92,
       2.92,
@@ -68,7 +68,7 @@
       3.11,
       3.11,
       3.11,
-      3.11,
+      4.32,
       4.32,
       4.32,
       4.32,
@@ -82,17 +82,16 @@
       1.17,
       1.17,
       1.17,
-      1.17,
       1.39,
       1.39,
       1.39,
       1.39,
       1.39,
       1.39,
+      1.68,
       1.68
     ],
     "gas_spot_kwh": [
-      1.36,
       1.35,
       1.33,
       1.36,
@@ -103,7 +102,8 @@
       1.64,
       1.62,
       1.63,
-      1.77
+      1.86,
+      1.95
     ],
     "geothermal_izmir": [
       1.1,
@@ -116,11 +116,10 @@
       1.1,
       1.1,
       1.1,
-      1.1,
-      1.33
+      1.33,
+      1.6
     ],
     "fueloil_izmir_kwh": [
-      5.01,
       5.16,
       5.44,
       5.51,
@@ -131,7 +130,8 @@
       6.06,
       6.02,
       6.14,
-      6.21
+      6.21,
+      5.58
     ]
   },
   "raw_series": {
@@ -140,17 +140,16 @@
       12.5,
       12.5,
       12.5,
-      12.5,
       14.8,
       14.8,
       14.8,
       14.8,
       14.8,
       14.8,
+      17.88,
       17.88
     ],
     "gas_spot_sm3": [
-      14.44,
       14.31,
       14.18,
       14.49,
@@ -161,10 +160,10 @@
       17.49,
       17.2,
       17.35,
-      18.82
+      19.76,
+      20.74
     ],
     "fueloil_izmir_kg": [
-      56.5,
       58.2,
       61.4,
       62.1,
@@ -175,106 +174,31 @@
       68.4,
       67.9,
       69.3,
-      70.07
+      70.07,
+      62.91
     ]
   },
   "current_kpi": {
-    "month_label": "Ekim 2026",
+    "month_label": "Kasım 2026",
     "electricity_t1": 2.92,
     "electricity_t2": 4.32,
     "electricity_ptf": 3.12,
     "gas_izmir_sm3": 17.88,
     "gas_izmir_kwh": 1.68,
-    "gas_spot_sm3": 18.82,
-    "gas_spot_kwh": 1.77,
-    "geothermal_izmir": 1.33,
+    "gas_spot_sm3": 20.74,
+    "gas_spot_kwh": 1.95,
+    "geothermal_izmir": 1.6,
     "fueloil_izmir_kg": 61.42,
     "fueloil_izmir_kwh": 5.45,
     "motorin_izmir_lt": 93.15,
-    "gasoline_95_izmir_lt": 74.39
+    "gasoline_95_izmir_lt": 74.39,
+    "electricity_t1_tax_incl": 3.24,
+    "electricity_t2_tax_incl": 4.86,
+    "electricity_ptf_monthly": 2.851,
+    "geothermal_izmir_m2_yr": 279.15,
+    "fueloil_izmir_monthly_kg": 62.91,
+    "fueloil_izmir_monthly_kwh": 5.58
   },
-  "useful_heat_comparison_oct2026": [
-    {
-      "tech": "Isı Pompası (Yerden Isıtma - Kademe 1)",
-      "scop_efficiency": "SCOP: 4,00",
-      "cost_tl_kwh": 0.73,
-      "category": "low",
-      "color": "#10b981",
-      "note": "İzmir ikliminde en ekonomik ısıtma çözümü"
-    },
-    {
-      "tech": "Isı Pompası (İzmir Ort. Referans - Kademe 1)",
-      "scop_efficiency": "SCOP: 3,50",
-      "cost_tl_kwh": 0.83,
-      "category": "low",
-      "color": "#10b981",
-      "note": "Ege kış koşullarında fancoil / düşük sıcaklık rejiminde"
-    },
-    {
-      "tech": "Isı Pompası (Yerden Isıtma - Kademe 2)",
-      "scop_efficiency": "SCOP: 4,00",
-      "cost_tl_kwh": 1.08,
-      "category": "low",
-      "color": "#059669",
-      "note": "Yüksek kademe elektrik tarifesinde bile doğalgazdan ucuz"
-    },
-    {
-      "tech": "Isı Pompası (İzmir Ort. Referans - Kademe 2)",
-      "scop_efficiency": "SCOP: 3,50",
-      "cost_tl_kwh": 1.23,
-      "category": "low",
-      "color": "#059669",
-      "note": "Doğalgaza kıyasla %33 daha tasarruflu"
-    },
-    {
-      "tech": "İzmir Jeotermal (Balçova & Narlıdere İZJET)",
-      "scop_efficiency": "Sayaçlı (%93 Dağıtım Verimi)",
-      "cost_tl_kwh": 1.43,
-      "category": "medium",
-      "color": "#0284c7",
-      "note": "Doğalgaza göre %22 daha ekonomik bölgesel ısıtma"
-    },
-    {
-      "tech": "Doğalgaz (Yoğuşmalı Kombi / Kaskad Kazan)",
-      "scop_efficiency": "%92 Hs Mevsimsel Verim",
-      "cost_tl_kwh": 1.83,
-      "category": "medium",
-      "color": "#f59e0b",
-      "note": "İzmirgaz 1. Kademe mesken tarifesi baz alınmıştır"
-    },
-    {
-      "tech": "Doğalgaz (Eski Konvansiyonel Kazan)",
-      "scop_efficiency": "%77 Hs İşletme Verimi",
-      "cost_tl_kwh": 2.18,
-      "category": "high",
-      "color": "#ea580c",
-      "note": "Yoğuşmasız sistemlerde bacadan ciddi ısı kaybı oluşur"
-    },
-    {
-      "tech": "Elektrikli Rezistans (UFO/Radyatör - Kademe 1)",
-      "scop_efficiency": "%100 Joule Verimi (COP: 1,0)",
-      "cost_tl_kwh": 2.92,
-      "category": "high",
-      "color": "#dc2626",
-      "note": "Yüksek elektrik faturasının birincil kaynağı"
-    },
-    {
-      "tech": "Elektrikli Rezistans (UFO/Radyatör - Kademe 2)",
-      "scop_efficiency": "%100 Joule Verimi (COP: 1,0)",
-      "cost_tl_kwh": 4.32,
-      "category": "critical",
-      "color": "#991b1b",
-      "note": "Doğalgaza göre 2,4 kat daha pahalı ısınma"
-    },
-    {
-      "tech": "Kalorifer Yakıtı (Fuel Oil No: 4 / Kal-Yak)",
-      "scop_efficiency": "%82 Hu Mevsimsel Verim",
-      "cost_tl_kwh": 7.58,
-      "category": "critical",
-      "color": "#b91c1c",
-      "note": "Merkezi sistemde doğalgazın 4,14 katı, ısı pompasının 9,1 katı maliyet"
-    }
-  ],
   "live_ticker_feed": {
     "updated_at": "2026-12-04T06:00:00.587794",
     "source": "OPET Resmi İzmir API, Yahoo Finance Spot & EPİAŞ / İzmirgaz",
@@ -371,10 +295,92 @@
         "id": "izjet",
         "name": "İZJET JEOTERMAL",
         "icon": "♨️",
-        "val": "24.50 ₺/m²",
-        "tag": "Bölgesel",
+        "val": "1.60 ₺/kWh",
+        "tag": "2026-27",
         "trend": "neutral"
       }
     ]
-  }
+  },
+  "useful_heat_comparison_nov2026": [
+    {
+      "tech": "Isı Pompası (Yerden Isıtma - Kademe 1)",
+      "scop_efficiency": "SCOP: 4,00",
+      "cost_tl_kwh": 0.81,
+      "category": "low",
+      "color": "#10b981",
+      "note": "Vergiler dahil Kademe 1 elektrik (3,24 TL/kWh) ile en düşük birim maliyet"
+    },
+    {
+      "tech": "Isı Pompası (İzmir Ort. Referans - Kademe 1)",
+      "scop_efficiency": "SCOP: 3,50",
+      "cost_tl_kwh": 0.93,
+      "category": "low",
+      "color": "#10b981",
+      "note": "Ege kış koşullarında fancoil / düşük sıcaklık rejiminde"
+    },
+    {
+      "tech": "Isı Pompası (Yerden Isıtma - Kademe 2)",
+      "scop_efficiency": "SCOP: 4,00",
+      "cost_tl_kwh": 1.22,
+      "category": "low",
+      "color": "#059669",
+      "note": "Vergiler dahil Kademe 2 elektrikte (4,86 TL/kWh) dahi doğalgazın altında"
+    },
+    {
+      "tech": "Isı Pompası (İzmir Ort. Referans - Kademe 2)",
+      "scop_efficiency": "SCOP: 3,50",
+      "cost_tl_kwh": 1.39,
+      "category": "low",
+      "color": "#059669",
+      "note": "Yoğuşmalı doğalgaza göre yaklaşık %24 daha düşük birim maliyet"
+    },
+    {
+      "tech": "İzmir Jeotermal (Balçova & Narlıdere İZJET)",
+      "scop_efficiency": "Sayaçlı (%93 Dağıtım Verimi)",
+      "cost_tl_kwh": 1.72,
+      "category": "medium",
+      "color": "#0284c7",
+      "note": "2026–2027 yeni tarifesi (1,60 TL/kWh) ile doğalgaza göre yaklaşık %6 daha ekonomik"
+    },
+    {
+      "tech": "Doğalgaz (Yoğuşmalı Kombi / Kaskad Kazan)",
+      "scop_efficiency": "%92 Hs Mevsimsel Verim",
+      "cost_tl_kwh": 1.83,
+      "category": "medium",
+      "color": "#f59e0b",
+      "note": "İzmirgaz 1. Kademe mesken tarifesi (17,88 TL/Sm³, KDV/ÖTV dahil)"
+    },
+    {
+      "tech": "Doğalgaz (Eski Konvansiyonel Kazan)",
+      "scop_efficiency": "%77 Hs İşletme Verimi",
+      "cost_tl_kwh": 2.18,
+      "category": "high",
+      "color": "#ea580c",
+      "note": "Yoğuşmasız sistemlerde bacadan 15 puan verim kaybı oluşur"
+    },
+    {
+      "tech": "Elektrikli Rezistans (UFO/Radyatör - Kademe 1)",
+      "scop_efficiency": "%100 Joule Verimi (COP: 1,0)",
+      "cost_tl_kwh": 3.24,
+      "category": "high",
+      "color": "#dc2626",
+      "note": "Vergiler dahil Kademe 1 elektrikte doğalgazdan %77 daha yüksek maliyet"
+    },
+    {
+      "tech": "Elektrikli Rezistans (UFO/Radyatör - Kademe 2)",
+      "scop_efficiency": "%100 Joule Verimi (COP: 1,0)",
+      "cost_tl_kwh": 4.86,
+      "category": "critical",
+      "color": "#991b1b",
+      "note": "Doğalgazın 2,66 katı maliyettedir"
+    },
+    {
+      "tech": "Kalorifer Yakıtı (Fuel Oil No: 4 / Kal-Yak)",
+      "scop_efficiency": "%82 Hu Mevsimsel Verim",
+      "cost_tl_kwh": 6.8,
+      "category": "critical",
+      "color": "#b91c1c",
+      "note": "Kasım 2026 İzmir ortalaması (62,91 TL/kg); doğalgazın 3,72 katı, referans ısı pompasının (SCOP 3,50) 7,3 katı maliyet"
+    }
+  ]
 }
