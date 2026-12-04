@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T06:00:00.587794",
+  "updated_at": "2026-12-04T09:00:00.947357",
   "period": "Son 12 Ay (Aralık 2025 - Kasım 2026)",
   "months": [
     "Ara 25",
@@ -200,63 +200,63 @@
     "fueloil_izmir_monthly_kwh": 5.58
   },
   "live_ticker_feed": {
-    "updated_at": "2026-12-04T06:00:00.587794",
-    "source": "OPET Resmi İzmir API, Yahoo Finance Spot & EPİAŞ / İzmirgaz",
+    "updated_at": "2026-12-04T09:00:00.947357",
+    "source": "OPET Resmi İzmir API, Yahoo Finance Spot, Gold API & EPİAŞ / İzmirgaz",
     "items": [
       {
         "id": "brent",
         "name": "BRENT PETROL",
         "icon": "🛢️",
-        "val": "$89.78",
-        "chg": "-0.54%",
-        "trend": "down"
+        "val": "$89.48",
+        "chg": "+0.00%",
+        "trend": "up"
       },
       {
         "id": "natgas",
         "name": "DOĞALGAZ (HH)",
         "icon": "🔥",
-        "val": "$3.70",
-        "chg": "+1.18%",
+        "val": "$3.66",
+        "chg": "+0.00%",
         "trend": "up"
       },
       {
         "id": "copper",
         "name": "BAKIR (COMEX)",
         "icon": "🥉",
-        "val": "$5.62/lb",
-        "chg": "-1.39%",
-        "trend": "down"
+        "val": "$5.53/lb",
+        "chg": "+0.00%",
+        "trend": "up"
       },
       {
         "id": "gold_gram",
         "name": "GRAM ALTIN",
         "icon": "🥇",
-        "val": "6.121 ₺",
-        "chg": "-0.86%",
-        "trend": "down"
+        "val": "5.981 ₺",
+        "chg": "+0.55%",
+        "trend": "up"
       },
       {
         "id": "silver",
         "name": "GÜMÜŞ (ONS)",
         "icon": "🥈",
-        "val": "$45.12",
-        "chg": "-2.72%",
-        "trend": "down"
+        "val": "$43.58",
+        "chg": "+0.00%",
+        "trend": "up"
       },
       {
         "id": "usd_try",
         "name": "USD/TRY",
         "icon": "💵",
-        "val": "50.99 ₺",
-        "chg": "+0.13%",
+        "val": "50.97 ₺",
+        "chg": "+0.15%",
         "trend": "up"
       },
       {
         "id": "eur_try",
         "name": "EUR/TRY",
         "icon": "💶",
-        "val": "55.05 ₺",
-        "chg": "-0.17%",
+        "val": "55.16 ₺",
+        "chg": "-0.08%",
         "trend": "down"
       },
       {
