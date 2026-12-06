@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T00:00:00.620551",
+  "updated_at": "2026-12-06T03:00:00.781486",
   "period": "Son 12 Ay (Aralık 2025 - Kasım 2026)",
   "months": [
     "Ara 25",
@@ -200,7 +200,7 @@
     "fueloil_izmir_monthly_kwh": 5.58
   },
   "live_ticker_feed": {
-    "updated_at": "2026-12-06T00:00:00.620551",
+    "updated_at": "2026-12-06T03:00:00.781486",
     "source": "OPET Resmi İzmir API, Yahoo Finance Spot, Gold API & EPİAŞ / İzmirgaz",
     "items": [
       {
