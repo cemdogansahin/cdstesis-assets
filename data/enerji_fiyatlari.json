@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T12:00:00.081719",
+  "updated_at": "2026-12-11T15:00:00.891680",
   "period": "Son 12 Ay (Aralık 2025 - Kasım 2026)",
   "months": [
     "Ara 25",
@@ -200,14 +200,14 @@
     "fueloil_izmir_monthly_kwh": 5.58
   },
   "live_ticker_feed": {
-    "updated_at": "2026-12-11T12:00:00.081719",
+    "updated_at": "2026-12-11T15:00:00.891680",
     "source": "OPET Resmi İzmir API, Yahoo Finance Spot, Gold API & EPİAŞ / İzmirgaz",
     "items": [
       {
         "id": "brent",
         "name": "BRENT PETROL",
         "icon": "🛢️",
-        "val": "$84.05",
+        "val": "$83.39",
         "chg": "+0.00%",
         "trend": "up"
       },
@@ -215,7 +215,7 @@
         "id": "natgas",
         "name": "DOĞALGAZ (HH)",
         "icon": "🔥",
-        "val": "$4.04",
+        "val": "$4.06",
         "chg": "+0.00%",
         "trend": "up"
       },
@@ -223,7 +223,7 @@
         "id": "copper",
         "name": "BAKIR (COMEX)",
         "icon": "🥉",
-        "val": "$5.50/lb",
+        "val": "$5.55/lb",
         "chg": "+0.00%",
         "trend": "up"
       },
@@ -231,7 +231,7 @@
         "id": "gold_gram",
         "name": "GRAM ALTIN",
         "icon": "🥇",
-        "val": "6.106 ₺",
+        "val": "6.150 ₺",
         "chg": "+0.55%",
         "trend": "up"
       },
@@ -239,7 +239,7 @@
         "id": "silver",
         "name": "GÜMÜŞ (ONS)",
         "icon": "🥈",
-        "val": "$43.65",
+        "val": "$44.45",
         "chg": "+0.00%",
         "trend": "up"
       },
