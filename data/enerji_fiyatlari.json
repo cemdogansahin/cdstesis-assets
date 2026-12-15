@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T00:00:00.364393",
+  "updated_at": "2026-12-15T03:00:00.329681",
   "period": "Son 12 Ay (Aralık 2025 - Kasım 2026)",
   "months": [
     "Ara 25",
@@ -190,8 +190,8 @@
     "geothermal_izmir": 1.6,
     "fueloil_izmir_kg": 58.04,
     "fueloil_izmir_kwh": 5.15,
-    "motorin_izmir_lt": 87.66,
-    "gasoline_95_izmir_lt": 76.56,
+    "motorin_izmir_lt": 87.76,
+    "gasoline_95_izmir_lt": 76.69,
     "electricity_t1_tax_incl": 3.24,
     "electricity_t2_tax_incl": 4.86,
     "electricity_ptf_monthly": 2.851,
@@ -200,14 +200,14 @@
     "fueloil_izmir_monthly_kwh": 5.58
   },
   "live_ticker_feed": {
-    "updated_at": "2026-12-15T00:00:00.364393",
+    "updated_at": "2026-12-15T03:00:00.329681",
     "source": "OPET Resmi İzmir API, Yahoo Finance Spot, Gold API & EPİAŞ / İzmirgaz",
     "items": [
       {
         "id": "brent",
         "name": "BRENT PETROL",
         "icon": "🛢️",
-        "val": "$84.81",
+        "val": "$84.47",
         "chg": "+0.00%",
         "trend": "up"
       },
@@ -215,7 +215,7 @@
         "id": "natgas",
         "name": "DOĞALGAZ (HH)",
         "icon": "🔥",
-        "val": "$3.91",
+        "val": "$3.90",
         "chg": "+0.00%",
         "trend": "up"
       },
@@ -223,7 +223,7 @@
         "id": "copper",
         "name": "BAKIR (COMEX)",
         "icon": "🥉",
-        "val": "$5.31/lb",
+        "val": "$5.30/lb",
         "chg": "+0.00%",
         "trend": "up"
       },
@@ -231,7 +231,7 @@
         "id": "gold_gram",
         "name": "GRAM ALTIN",
         "icon": "🥇",
-        "val": "6.033 ₺",
+        "val": "6.034 ₺",
         "chg": "+0.55%",
         "trend": "up"
       },
@@ -239,7 +239,7 @@
         "id": "silver",
         "name": "GÜMÜŞ (ONS)",
         "icon": "🥈",
-        "val": "$42.11",
+        "val": "$42.00",
         "chg": "+0.00%",
         "trend": "up"
       },
@@ -263,7 +263,7 @@
         "id": "motorin",
         "name": "MOTORİN (İZMİR)",
         "icon": "⛽",
-        "val": "87.66 ₺/Lt",
+        "val": "87.76 ₺/Lt",
         "tag": "OPET",
         "trend": "neutral"
       },
@@ -271,7 +271,7 @@
         "id": "benzin95",
         "name": "BENZİN 95 (İZMİR)",
         "icon": "🚗",
-        "val": "76.56 ₺/Lt",
+        "val": "76.69 ₺/Lt",
         "tag": "OPET",
         "trend": "neutral"
       },
