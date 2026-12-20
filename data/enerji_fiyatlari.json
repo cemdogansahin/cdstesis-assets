@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T21:00:00.623781",
+  "updated_at": "2026-12-21T00:00:01.122324",
   "period": "Son 12 Ay (Aralık 2025 - Kasım 2026)",
   "months": [
     "Ara 25",
@@ -182,7 +182,7 @@
     "month_label": "Kasım 2026",
     "electricity_t1": 2.92,
     "electricity_t2": 4.32,
-    "electricity_ptf": 1.67,
+    "electricity_ptf": 2.16,
     "gas_izmir_sm3": 17.88,
     "gas_izmir_kwh": 1.68,
     "gas_spot_sm3": 20.74,
@@ -200,7 +200,7 @@
     "fueloil_izmir_monthly_kwh": 5.58
   },
   "live_ticker_feed": {
-    "updated_at": "2026-12-20T21:00:00.623781",
+    "updated_at": "2026-12-21T00:00:01.122324",
     "source": "OPET Resmi İzmir API, Yahoo Finance Spot, Gold API & EPİAŞ / İzmirgaz",
     "items": [
       {
@@ -279,7 +279,7 @@
         "id": "epias_ptf",
         "name": "EPİAŞ PTF",
         "icon": "⚡",
-        "val": "1.670 ₺/MWh",
+        "val": "2.160 ₺/MWh",
         "tag": "Spot",
         "trend": "neutral"
       },
