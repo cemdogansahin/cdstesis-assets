@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T21:00:00.658785",
+  "updated_at": "2026-12-22T00:00:01.033419",
   "period": "Son 12 Ay (Aralık 2025 - Kasım 2026)",
   "months": [
     "Ara 25",
@@ -182,16 +182,16 @@
     "month_label": "Kasım 2026",
     "electricity_t1": 2.92,
     "electricity_t2": 4.32,
-    "electricity_ptf": 2.16,
+    "electricity_ptf": 2.63,
     "gas_izmir_sm3": 17.88,
     "gas_izmir_kwh": 1.68,
     "gas_spot_sm3": 20.74,
     "gas_spot_kwh": 1.95,
     "geothermal_izmir": 1.6,
-    "fueloil_izmir_kg": 65.63,
-    "fueloil_izmir_kwh": 5.82,
-    "motorin_izmir_lt": 97.11,
-    "gasoline_95_izmir_lt": 76.48,
+    "fueloil_izmir_kg": 58.5,
+    "fueloil_izmir_kwh": 5.19,
+    "motorin_izmir_lt": 87.76,
+    "gasoline_95_izmir_lt": 76.69,
     "electricity_t1_tax_incl": 3.24,
     "electricity_t2_tax_incl": 4.86,
     "electricity_ptf_monthly": 2.851,
@@ -200,14 +200,14 @@
     "fueloil_izmir_monthly_kwh": 5.58
   },
   "live_ticker_feed": {
-    "updated_at": "2026-12-21T21:00:00.658785",
+    "updated_at": "2026-12-22T00:00:01.033419",
     "source": "OPET Resmi İzmir API, Yahoo Finance Spot, Gold API & EPİAŞ / İzmirgaz",
     "items": [
       {
         "id": "brent",
         "name": "BRENT PETROL",
         "icon": "🛢️",
-        "val": "$88.15",
+        "val": "$88.61",
         "chg": "+0.00%",
         "trend": "up"
       },
@@ -215,7 +215,7 @@
         "id": "natgas",
         "name": "DOĞALGAZ (HH)",
         "icon": "🔥",
-        "val": "$3.50",
+        "val": "$3.49",
         "chg": "+0.00%",
         "trend": "up"
       },
@@ -223,7 +223,7 @@
         "id": "copper",
         "name": "BAKIR (COMEX)",
         "icon": "🥉",
-        "val": "$5.48/lb",
+        "val": "$5.49/lb",
         "chg": "+0.00%",
         "trend": "up"
       },
@@ -231,7 +231,7 @@
         "id": "gold_gram",
         "name": "GRAM ALTIN",
         "icon": "🥇",
-        "val": "5.983 ₺",
+        "val": "5.975 ₺",
         "chg": "+0.55%",
         "trend": "up"
       },
@@ -239,7 +239,7 @@
         "id": "silver",
         "name": "GÜMÜŞ (ONS)",
         "icon": "🥈",
-        "val": "$42.31",
+        "val": "$42.16",
         "chg": "+0.00%",
         "trend": "up"
       },
@@ -263,7 +263,7 @@
         "id": "motorin",
         "name": "MOTORİN (İZMİR)",
         "icon": "⛽",
-        "val": "97.11 ₺/Lt",
+        "val": "87.76 ₺/Lt",
         "tag": "OPET",
         "trend": "neutral"
       },
@@ -271,7 +271,7 @@
         "id": "benzin95",
         "name": "BENZİN 95 (İZMİR)",
         "icon": "🚗",
-        "val": "76.48 ₺/Lt",
+        "val": "76.69 ₺/Lt",
         "tag": "OPET",
         "trend": "neutral"
       },
@@ -279,7 +279,7 @@
         "id": "epias_ptf",
         "name": "EPİAŞ PTF",
         "icon": "⚡",
-        "val": "2.160 ₺/MWh",
+        "val": "2.629 ₺/MWh",
         "tag": "Spot",
         "trend": "neutral"
       },
