@@ -1,8 +1,8 @@
 /**
- * CDS Tesis Yönetimi ve Enerji Danışmanlığı (cdstesis.com.tr)
+ * CDS Enerji Mühendisliği & Ev Ekonomisi Bilgi Bankası (cdstesis.com.tr)
  * Central Core Runtime & Dynamic Widgets (CDN Asset)
  * Author: Cem Doğan Şahin
- * Version: 2.0.0 (AdSense Clean & Verified Architecture)
+ * Version: 2.1.0 (Pure Independent Knowledge Blog & AdSense Ready)
  */
 
 (function () {
@@ -380,24 +380,24 @@
     if (footerMount && !document.getElementById('cdsFooterResourceCard')) {
       footerMount.innerHTML = `
         <div class="cds-footer-sub-card" id="cdsFooterResourceCard">
-          <div class="cds-sub-badge">CDS Tesis Yönetimi &amp; Enerji Danışmanlığı</div>
+          <div class="cds-sub-badge">CDS Enerji Mühendisliği &amp; Ev Ekonomisi</div>
           <h3>Mühendislik Rehberleri ve Canlı Enerji Araçları</h3>
           <p class="cds-sub-desc">
-            İzmir ve Türkiye genelindeki site yönetimleri, apartman yöneticileri ve kat malikleri için hazırlanan tüm teknik rehberlere, interaktif tasarruf simülatörlerine ve güncel enerji tarifelerine doğrudan ulaşabilirsiniz.
+            Konut sakinleri, ev sahipleri ve teknik okurlar için hazırlanan ısıtma, güneş enerjisi, elektrik tarifeleri ve bina fiziği rehberlerine, 2 dakikalık hesaplayıcılara ve güncel enerji fiyat endeksine ücretsiz ulaşabilirsiniz.
           </p>
           <div class="cds-cta-actions">
             <a href="/p/rehberler.html" class="cds-cta-btn-primary">📚 Tüm Mühendislik Rehberleri</a>
             <a href="/p/izmir-turkiye-enerji-fiyat-gostergesi.html" class="cds-cta-btn-secondary">📊 Canlı Enerji Fiyatları</a>
-            <a href="/p/iletisim-ve-ucretsiz-kesif.html" class="cds-cta-btn-secondary">✉️ Ücretsiz Ön İnceleme &amp; İletişim</a>
+            <a href="/p/iletisim-ve-ucretsiz-kesif.html" class="cds-cta-btn-secondary">✉️ İletişim &amp; Soru Gönder</a>
           </div>
         </div>
       `;
     }
 
-    // B. Clean Navigation & Footer: Remove discontinued Sektor Haberleri links & add Rehberler
+    // B. Clean Navigation & Footer: Remove discontinued Sektor Haberleri & Hizmetlerim links & add Rehberler
     try {
-      // Remove Sektor Haberleri from any nav list
-      var deadNavLinks = document.querySelectorAll('a[href*="sektor-haberleri"]');
+      // Remove Sektor Haberleri & Hizmetlerim from any nav/footer list
+      var deadNavLinks = document.querySelectorAll('a[href*="sektor-haberleri"], a[href*="hizmetlerim"]');
       deadNavLinks.forEach(function (a) {
         if (a.parentElement && a.parentElement.tagName === 'LI') {
           a.parentElement.remove();
