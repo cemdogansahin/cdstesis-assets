@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 80" width="380" height="80">
+  <defs>
+    <style>
+      @font-face {
+        font-family: 'InterLocal';
+        src: url('file:///home/cdsahin/brand_assets/Inter-SemiBold.ttf') format('truetype');
+        font-weight: 600;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: 'InterLocal';
+        src: url('file:///home/cdsahin/brand_assets/Inter-Bold.ttf') format('truetype');
+        font-weight: 700;
+        font-style: normal;
+      }
+      .wm-main {
+        font-family: 'InterLocal', 'Inter', -apple-system, 'Noto Sans', sans-serif;
+        font-weight: 600;
+        font-size: 32px;
+        letter-spacing: 0.015em;
+        fill: #1F4E79;
+      }
+      .wm-tld {
+        font-family: 'InterLocal', 'Inter', -apple-system, 'Noto Sans', sans-serif;
+        font-weight: 400;
+        font-size: 32px;
+        letter-spacing: 0.015em;
+        fill: #64748B;
+      }
+    </style>
+  </defs>
+  <g transform="translate(8, 8)">
+
+  <path d="M 10 43.5 A 22.5 22.5 0 0 1 54 43.5" fill="none" stroke="#1F4E79" stroke-width="4.6" stroke-linecap="round"/>
+  <path d="M 21 43.5 A 11.5 11.5 0 0 1 43 43.5" fill="none" stroke="#C9822B" stroke-width="4.6" stroke-linecap="round"/>
+  </g>
+  <text x="86" y="51" dominant-baseline="auto">
+    <tspan class="wm-main" style="fill:#1F4E79;">cdstesis</tspan><tspan class="wm-tld" style="fill:#64748B;">.com.tr</tspan>
+  </text>
+</svg>
