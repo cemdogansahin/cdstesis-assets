@@ -2,7 +2,7 @@
  * CDS Enerji Mühendisliği & Ev Ekonomisi Bilgi Bankası (cdstesis.com.tr)
  * Central Core Runtime & Dynamic Widgets (CDN Asset)
  * Author: Cem Doğan Şahin
- * Version: 2.1.0 (Pure Independent Knowledge Blog & AdSense Ready)
+ * Version: 2.2.0 (Japandi Unified Inter Typography, Post-Page HTML2 Guard & Mobile UX)
  */
 
 (function () {
@@ -123,6 +123,81 @@
         }
         .widget.Label, #Label1 {
           display: none !important;
+        }
+
+        /* Pure Blog UX: Hide Homepage Welcome Box (HTML2) on Article & Static Pages */
+        body:not(.homepage-view) #HTML2 {
+          display: none !important;
+        }
+
+        /* Global Unified Japandi Typography (Eliminate Contempo/Soho Serif Leaks) */
+        body,
+        body button,
+        body input,
+        body select,
+        body textarea,
+        .widget.PageList,
+        .widget.PageList a,
+        .widget.FeaturedPost,
+        .widget.FeaturedPost .snippet-item,
+        .widget.Blog,
+        .post-body,
+        .post-body p,
+        .post-body li,
+        .post-body td,
+        .post-body th,
+        .byline,
+        .post-timestamp,
+        .snippet-item,
+        .jump-link,
+        #comments {
+          font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif !important;
+        }
+        .post-body code,
+        .post-body pre {
+          font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace !important;
+        }
+
+        /* Clean Reading Rhythm & Featured Post Snippet Clamp */
+        .post-body {
+          font-size: 16px;
+          line-height: 1.75;
+          color: #1e293b;
+        }
+        .post-body img {
+          max-width: 100%;
+          height: auto;
+        }
+        .widget.FeaturedPost .snippet-item {
+          font-size: 14.5px !important;
+          line-height: 1.65 !important;
+          color: #475569 !important;
+          display: -webkit-box !important;
+          -webkit-line-clamp: 5;
+          -webkit-box-orient: vertical;
+          overflow: hidden !important;
+        }
+        .widget.FeaturedPost .snippet-fade {
+          display: none !important;
+        }
+
+        /* Mobile Polish: Crisp Japandi Hero & Eliminate Narrow-Screen Justify Word Gaps */
+        @media (max-width: 639px) {
+          body.homepage-view .hero-image.has-image {
+            height: 96px !important;
+            padding: 0 !important;
+            margin-bottom: 14px !important;
+            background-size: 92% auto !important;
+            border-bottom: 1px solid #e6e2d8 !important;
+          }
+          .cds-hero {
+            padding: 18px 16px !important;
+          }
+          .cds-hero p,
+          .post-body p,
+          .post-body li {
+            text-align: left !important;
+          }
         }
         .widget.PopularPosts {
           margin: 30px auto;
