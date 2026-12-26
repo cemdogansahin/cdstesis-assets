@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T21:00:00.538933",
+  "updated_at": "2026-12-27T00:00:00.658591",
   "period": "Son 12 Ay (Aralık 2025 - Kasım 2026)",
   "months": [
     "Ara 25",
@@ -182,7 +182,7 @@
     "month_label": "Kasım 2026",
     "electricity_t1": 2.92,
     "electricity_t2": 4.32,
-    "electricity_ptf": 2.83,
+    "electricity_ptf": 1.95,
     "gas_izmir_sm3": 17.88,
     "gas_izmir_kwh": 1.68,
     "gas_spot_sm3": 20.74,
@@ -200,14 +200,14 @@
     "fueloil_izmir_monthly_kwh": 5.58
   },
   "live_ticker_feed": {
-    "updated_at": "2026-12-26T21:00:00.538933",
+    "updated_at": "2026-12-27T00:00:00.658591",
     "source": "OPET Resmi İzmir API, Yahoo Finance Spot, Gold API & EPİAŞ / İzmirgaz",
     "items": [
       {
         "id": "brent",
         "name": "BRENT PETROL",
         "icon": "🛢️",
-        "val": "$88.22",
+        "val": "$87.94",
         "chg": "+0.00%",
         "trend": "up"
       },
@@ -215,7 +215,7 @@
         "id": "natgas",
         "name": "DOĞALGAZ (HH)",
         "icon": "🔥",
-        "val": "$3.12",
+        "val": "$3.13",
         "chg": "+0.00%",
         "trend": "up"
       },
@@ -279,7 +279,7 @@
         "id": "epias_ptf",
         "name": "EPİAŞ PTF",
         "icon": "⚡",
-        "val": "2.830 ₺/MWh",
+        "val": "1.946 ₺/MWh",
         "tag": "Spot",
         "trend": "neutral"
       },
