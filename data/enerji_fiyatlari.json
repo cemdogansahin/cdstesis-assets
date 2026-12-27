@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T03:00:00.742893",
+  "updated_at": "2026-12-27T06:00:01.024387",
   "period": "Son 12 Ay (Ocak 2026 - Aralık 2026 Ön Görünüm)",
   "months": [
     "Oca 26",
@@ -200,7 +200,7 @@
     "fueloil_izmir_monthly_kwh": 5.23
   },
   "live_ticker_feed": {
-    "updated_at": "2026-12-27T03:00:00.742893",
+    "updated_at": "2026-12-27T06:00:01.024387",
     "source": "OPET Resmi İzmir API, Yahoo Finance Spot, Gold API & EPİAŞ / İzmirgaz",
     "items": [
       {
@@ -231,7 +231,7 @@
         "id": "gold_gram",
         "name": "GRAM ALTIN",
         "icon": "🥇",
-        "val": "6.038 ₺",
+        "val": "6.039 ₺",
         "chg": "+0.55%",
         "trend": "up"
       },
@@ -247,7 +247,7 @@
         "id": "usd_try",
         "name": "USD/TRY",
         "icon": "💵",
-        "val": "51.64 ₺",
+        "val": "51.65 ₺",
         "chg": "+0.15%",
         "trend": "up"
       },
@@ -255,7 +255,7 @@
         "id": "eur_try",
         "name": "EUR/TRY",
         "icon": "💶",
-        "val": "55.25 ₺",
+        "val": "55.27 ₺",
         "chg": "-0.08%",
         "trend": "down"
       },
