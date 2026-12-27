@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T09:00:00.309175",
+  "updated_at": "2026-12-27T12:00:00.323215",
   "period": "Son 12 Ay (Ocak 2026 - Aralık 2026 Ön Görünüm)",
   "months": [
     "Oca 26",
@@ -200,7 +200,7 @@
     "fueloil_izmir_monthly_kwh": 5.23
   },
   "live_ticker_feed": {
-    "updated_at": "2026-12-27T09:00:00.309175",
+    "updated_at": "2026-12-27T12:00:00.323215",
     "source": "OPET Resmi İzmir API, Yahoo Finance Spot, Gold API & EPİAŞ / İzmirgaz",
     "items": [
       {
@@ -239,7 +239,7 @@
         "id": "silver",
         "name": "GÜMÜŞ (ONS)",
         "icon": "🥈",
-        "val": "$42.75",
+        "val": "$42.81",
         "chg": "+0.00%",
         "trend": "up"
       },
