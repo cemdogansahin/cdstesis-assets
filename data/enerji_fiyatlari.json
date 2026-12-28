@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T12:00:00.277939",
+  "updated_at": "2026-12-28T15:00:00.635517",
   "period": "Son 12 Ay (Ocak 2026 - Aralık 2026 Ön Görünüm)",
   "months": [
     "Oca 26",
@@ -200,14 +200,14 @@
     "fueloil_izmir_monthly_kwh": 5.23
   },
   "live_ticker_feed": {
-    "updated_at": "2026-12-28T12:00:00.277939",
+    "updated_at": "2026-12-28T15:00:00.635517",
     "source": "OPET Resmi İzmir API, Yahoo Finance Spot, Gold API & EPİAŞ / İzmirgaz",
     "items": [
       {
         "id": "brent",
         "name": "BRENT PETROL",
         "icon": "🛢️",
-        "val": "$88.45",
+        "val": "$88.69",
         "chg": "+0.00%",
         "trend": "up"
       },
@@ -231,7 +231,7 @@
         "id": "gold_gram",
         "name": "GRAM ALTIN",
         "icon": "🥇",
-        "val": "5.981 ₺",
+        "val": "5.973 ₺",
         "chg": "+0.55%",
         "trend": "up"
       },
